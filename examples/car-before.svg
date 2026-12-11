@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd0ff"/>
+      <stop offset="1" stop-color="#ffe9c7"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a7a"/>
+      <stop offset="1" stop-color="#d81e48"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9f0ff"/>
+      <stop offset="1" stop-color="#6ab8e8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="650" cy="90" r="42" fill="#fff3b0"/>
+
+  <g fill="#fff" opacity="0.9">
+    <ellipse cx="150" cy="80" rx="50" ry="16"/>
+    <ellipse cx="185" cy="70" rx="35" ry="14"/>
+    <ellipse cx="420" cy="55" rx="45" ry="14"/>
+    <ellipse cx="450" cy="46" rx="30" ry="12"/>
+  </g>
+
+  <path d="M0 250 Q120 190 240 240 T480 235 T800 225 L800 280 L0 280 Z" fill="#8fd694"/>
+  <path d="M0 265 Q150 225 300 262 T600 255 T800 250 L800 290 L0 290 Z" fill="#6cc47a"/>
+
+  <rect x="0" y="285" width="800" height="165" fill="#4a4e5a"/>
+  <rect x="0" y="280" width="800" height="8" fill="#e8e8e8"/>
+  <rect x="0" y="440" width="800" height="10" fill="#e8e8e8"/>
+  <g fill="#ffd84a">
+    <rect x="20" y="365" width="90" height="8" rx="3"/>
+    <rect x="170" y="365" width="90" height="8" rx="3"/>
+    <rect x="320" y="365" width="90" height="8" rx="3"/>
+    <rect x="470" y="365" width="90" height="8" rx="3"/>
+    <rect x="620" y="365" width="90" height="8" rx="3"/>
+  </g>
+
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <line x1="40" y1="330" x2="130" y2="330"/>
+    <line x1="30" y1="395" x2="150" y2="395"/>
+    <line x1="60" y1="420" x2="120" y2="420"/>
+  </g>
+
+  <ellipse cx="420" cy="410" rx="190" ry="18" fill="#000" opacity="0.28"/>
+
+  <g>
+    <path d="M200 372 Q190 330 230 322 L300 316 Q340 270 400 266 L470 266 Q520 270 545 312 L620 322 Q660 332 655 372 Z" fill="url(#body)"/>
+    <path d="M320 312 Q352 280 402 278 L440 278 L440 312 Z" fill="url(#glass)"/>
+    <path d="M452 278 L480 278 Q510 284 528 312 L452 312 Z" fill="url(#glass)"/>
+    <rect x="440" y="276" width="12" height="38" fill="#b01638"/>
+    <path d="M335 304 Q356 288 380 286" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.7"/>
+
+    <path d="M230 340 L650 340" stroke="#a3112f" stroke-width="3"/>
+    <rect x="470" y="326" width="30" height="7" rx="3.5" fill="#a3112f"/>
+
+    <rect x="196" y="322" width="46" height="16" rx="6" fill="#ffd84a"/>
+    <path d="M200 326 L228 330" stroke="#fff6c2" stroke-width="3" stroke-linecap="round"/>
+    <path d="M624 326 Q652 328 656 346 L636 346 Z" fill="#fff6c2"/>
+    <ellipse cx="660" cy="342" rx="12" ry="8" fill="#fff6c2" opacity="0.4"/>
+
+    <path d="M200 372 L655 372 L655 380 L200 380 Z" fill="#8c0f2a"/>
+
+    <path d="M205 296 L195 296 L195 312 L240 322 Z" fill="#b01638"/>
+    <rect x="190" y="290" width="70" height="8" rx="4" fill="#8c0f2a"/>
+    <rect x="212" y="296" width="6" height="26" fill="#8c0f2a"/>
+
+    <ellipse cx="560" cy="352" rx="12" ry="9" fill="#ff8aa3" opacity="0.7"/>
+    <g fill="#222">
+      <circle cx="600" cy="346" r="3.5"/>
+      <circle cx="622" cy="346" r="3.5"/>
+    </g>
+    <path d="M596 356 Q611 366 626 356" stroke="#222" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <g>
+    <circle cx="288" cy="380" r="36" fill="#1d1d24"/>
+    <circle cx="288" cy="380" r="22" fill="#d9dde3"/>
+    <circle cx="288" cy="380" r="8" fill="#555b66"/>
+    <g stroke="#888e99" stroke-width="4" stroke-linecap="round">
+      <line x1="288" y1="360" x2="288" y2="400"/>
+      <line x1="268" y1="380" x2="308" y2="380"/>
+      <line x1="274" y1="366" x2="302" y2="394"/>
+      <line x1="302" y1="366" x2="274" y2="394"/>
+    </g>
+    <circle cx="563" cy="380" r="36" fill="#1d1d24"/>
+    <circle cx="563" cy="380" r="22" fill="#d9dde3"/>
+    <circle cx="563" cy="380" r="8" fill="#555b66"/>
+    <g stroke="#888e99" stroke-width="4" stroke-linecap="round">
+      <line x1="563" y1="360" x2="563" y2="400"/>
+      <line x1="543" y1="380" x2="583" y2="380"/>
+      <line x1="549" y1="366" x2="577" y2="394"/>
+      <line x1="577" y1="366" x2="549" y2="394"/>
+    </g>
+  </g>
+
+  <g stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.75">
+    <line x1="60" y1="335" x2="150" y2="335"/>
+    <line x1="90" y1="355" x2="170" y2="355"/>
+    <line x1="40" y1="375" x2="140" y2="375"/>
+  </g>
+</svg>
