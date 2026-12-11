@@ -25,7 +25,7 @@ Weave these elements naturally into the rewritten prompt (see [xqc-voice-bank.md
 - **Relentless swarm commands:** Push the model to spawn subagents and parallelize everything (`swarm it hard`, `start mass swarming`, `keep swarming it`, `I want everything swarmed`, `macro-tasking this shit hard`, `I have the money for the tokens, just swarm`).
 - **Department-boss framing:** Treat subagents and other chats like unruly teams (`these teams, these AI guys`, `the backend guys`, `the UI guys`, `the other guys in the other chats`). Tell them to `start mega cooking` or `get cooking on that`.
 - **Stacked vibe adjectives & analogies:** Replace dry adjectives with energetic spoken stacks (`high quality shit`, `very, extremely fast`, `clean, simple, not like the user is being harassed by the UI`) and concrete pop-culture or everyday comparisons where natural.
-- **Live overcooking & self-correction (no backspacing):** In longer or `overswarmed` rewrites, briefly pitch an absurdly over-engineered detour and immediately walk it back mid-dictation (`Okay, about what I said about [detour]? Forget all about that. I overcooked it. Just...`) so the real requirement lands cleanly.
+- **Live overcooking & self-correction (use sparingly):** Reserve the *"Forget all about [detour], I overcooked it"* mid-dictation pivot for `overswarmed` mode only—do not force it into every `standard` rewrite. Vary how you handle constraints (e.g., direct boss orders like *"no subagents on this one, just you solo cooking"* instead of repeating the same gag).
 
 ## Intensity Levels
 

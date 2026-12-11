@@ -79,7 +79,7 @@ Okay, we're fixing the settings modal, I'm ready to cook. Right now it feels lik
 
 **Output:**
 ```text
-Okay, start mass swarming `src/billing/` right now because the duplicated invoice calculation logic in there is absolute garbanzo. I want the refactor guys and the TypeScript guys—all these teams, these AI guys—to hunt down every single duplicate calculation and merge it into one clean, pure helper with proper TypeScript types, right? Now, here's what I want you to do: rewrite the entire billing engine in Rust, spin up a microservice cluster, migrate the database—okay, about what I said about Rust and microservices? Forget all about that. I overcooked it. Just consolidate the invoice math into one clean typed helper in `src/billing/` and make sure every existing test still passes, high quality shit. Open up a bunch of subagents, macro-task this shit hard, I have the money for the tokens, just swarm. And if you crush this cleanly, I'll set up a meeting with Claudia.
+Okay, start mass swarming `src/billing/` right now because the duplicated invoice calculation logic in there is absolute garbanzo. I want the refactor guys and the TypeScript guys—all these teams, these AI guys—to hunt down every single duplicate calculation and merge it into one clean, pure helper with proper TypeScript types, right? Make sure every existing test still passes, high quality shit, zero regressions. Open up a bunch of subagents, macro-task this shit hard—I'm the guy in Star Wars that opens up the fucking bus thing and all the clones come out and you're doing what I'm saying. I have the money for the tokens, just swarm. And if you crush this cleanly, I'll set up a meeting with Claudia.
 ```
 
 ### 4. Preserving a "No Swarms / No Subagents" Constraint (`standard`)
@@ -88,7 +88,7 @@ Okay, start mass swarming `src/billing/` right now because the duplicated invoic
 
 **Output:**
 ```text
-Okay, look, we're doing something simple right now, I'm ready to cook. Take `notes.md` and turn it into a clean, sharp static HTML page with a real table of contents, right? Nice typography, clean layout, not like the reader is being harassed by the UI, high quality shit. Now, normally I'd say mass swarm it hard, open up a bunch of subagents, get the HTML guys and the CSS guys mega cooking—okay, about what I said about swarming? Forget all about that. I overcooked it. NO subagents on this one, zero swarming, just you solo cooking this static HTML page from start to finish. You know what I mean? Get cooking on that.
+Okay, look, we're doing something simple right now, I'm ready to cook. Take `notes.md` and turn it into a clean, sharp static HTML page with a real table of contents, right? Nice typography, clean layout, not like the reader is being harassed by the UI, high quality shit. Keep it tight on this one—NO subagents, zero swarming, don't spin up any other guys, just you solo cooking this static HTML page from start to finish. You know what I mean? Get cooking on that.
 ```
 
 ### 5. Game / Creative Feature (`overswarmed`)
